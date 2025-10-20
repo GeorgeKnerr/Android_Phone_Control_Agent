@@ -1,0 +1,9 @@
+# Python bytecode cache
+__pycache__/
+
+# Runtime logs produced by the agent
+*.log
+old_logs/
+
+# Generated screenshots saved during runs
+screenshots/

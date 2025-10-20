@@ -444,27 +444,6 @@ Solutions in order of preference:
 - Solution: Use Windows Terminal or enable UTF-8 in legacy console
 - Or: Run with UTF-8 mode: `python -X utf8 ui.py`
 
-## Development
-
-+ If you plan to develop or run tests, add this short section:
-+
-+ ### Running Tests
-+
-+ ```bash
-+ # Run unit / integration tests
-+ pytest tests/
-+ ```
-+
-+ ### Code Style
-+
-+ ```bash
-+ # Format code
-+ black .
-+
-+ # Lint
-+ flake8 .
-+ ```
-
 ## How It Works
 
 ### Execution Pipeline
